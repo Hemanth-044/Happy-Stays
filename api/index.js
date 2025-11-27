@@ -37,9 +37,10 @@ app.use(
 app.use(express.json());
 
 // CORS
+const clientUrl = process.env.CLIENT_URL.replace(/\/$/, "");
 app.use(
   cors({
-    origin: process.env.CLIENT_URL,
+    origin: [clientUrl, `${clientUrl}/`],
     credentials: true,
   })
 );
