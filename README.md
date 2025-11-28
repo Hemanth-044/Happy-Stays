@@ -2,7 +2,13 @@
 
 HappyStays is a modern, full-stack travel booking application designed to provide a seamless experience for travelers and hosts. Built with the **MERN Stack**, it offers a robust platform for discovering unique accommodations, managing bookings, and hosting properties.
 
-![HappyStays Banner](https://images.unsplash.com/photo-1501785888041-af3ef285b470?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80)
+![alt text](imgs/6.png)
+![alt text](imgs/1.png)
+![alt text](imgs/2.png)
+![alt text](imgs/3.png)
+![alt text](imgs/4.png)
+![alt text](imgs/5.png)
+
 
 ## 📋 Table of Contents
 
@@ -81,14 +87,14 @@ cd happy-stays
 Navigate to the `api` directory and install dependencies:
 ```bash
 cd api
-yarn install  # or npm install
+yarn install
 ```
 
 ### 3. Frontend Setup
 Navigate to the `client` directory and install dependencies:
 ```bash
 cd ../client
-yarn install  # or npm install
+yarn install
 ```
 
 ---
@@ -127,7 +133,7 @@ yarn start
 ### Start the Frontend Client
 In the `client` directory:
 ```bash
-yarn dev
+yarn run dev
 # Client runs on http://localhost:5173
 ```
 
